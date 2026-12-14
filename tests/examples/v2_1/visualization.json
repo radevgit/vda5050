@@ -1,0 +1,17 @@
+{
+  "headerId": 3,
+  "timestamp": "2026-12-14T10:00:02.00Z",
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "agvPosition": {
+    "positionInitialized": true,
+    "localizationScore": 0.9,
+    "deviationRange": 0.05,
+    "x": 1.5,
+    "y": 2.0,
+    "theta": 0.0,
+    "mapId": "hall"
+  },
+  "velocity": { "vx": 1.0, "vy": 0.0, "omega": 0.1 }
+}

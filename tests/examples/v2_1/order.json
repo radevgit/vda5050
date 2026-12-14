@@ -1,0 +1,69 @@
+{
+  "headerId": 4,
+  "timestamp": "2026-12-14T10:00:03.00Z",
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "orderId": "o-1",
+  "orderUpdateId": 0,
+  "zoneSetId": "z-1",
+  "nodes": [
+    {
+      "nodeId": "n1",
+      "sequenceId": 0,
+      "nodeDescription": "start",
+      "released": true,
+      "nodePosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "theta": 0.0,
+        "allowedDeviationXY": 0.1,
+        "allowedDeviationTheta": 0.1,
+        "mapId": "hall",
+        "mapDescription": "ground floor"
+      },
+      "actions": []
+    },
+    {
+      "nodeId": "n2",
+      "sequenceId": 2,
+      "released": false,
+      "actions": [
+        { "actionType": "pick", "actionId": "a-3", "blockingType": "SOFT" }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edgeId": "e1",
+      "sequenceId": 1,
+      "edgeDescription": "aisle",
+      "released": true,
+      "startNodeId": "n1",
+      "endNodeId": "n2",
+      "maxSpeed": 1.5,
+      "maxHeight": 2.0,
+      "minHeight": 0.1,
+      "orientation": 0.0,
+      "orientationType": "TANGENTIAL",
+      "direction": "straight",
+      "rotationAllowed": false,
+      "maxRotationSpeed": 0.5,
+      "trajectory": {
+        "degree": 1,
+        "knotVector": [0.0, 0.0, 1.0, 1.0],
+        "controlPoints": [
+          { "x": 0.0, "y": 0.0, "weight": 1.0 },
+          { "x": 5.0, "y": 0.0 }
+        ]
+      },
+      "length": 5.0,
+      "corridor": {
+        "leftWidth": 0.5,
+        "rightWidth": 0.5,
+        "corridorRefPoint": "KINEMATICCENTER"
+      },
+      "actions": []
+    }
+  ]
+}

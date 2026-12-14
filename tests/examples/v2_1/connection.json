@@ -1,0 +1,8 @@
+{
+  "headerId": 1,
+  "timestamp": "2026-12-14T10:00:00.00Z",
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "connectionState": "CONNECTIONBROKEN"
+}

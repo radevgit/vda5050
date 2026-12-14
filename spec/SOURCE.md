@@ -10,4 +10,11 @@ Files:
 - `VDA5050_EN.md` — specification text (leading if it differs from the schemas)
 - `LICENSE-VDA5050` — upstream licence (MIT)
 
+## 2.1.0
+
+Tag: `2.1.0`
+Commit: `511d01d71587e8a3dc5e71d4f41dc52466f4284c`
+
+Files in `2.1.0/`, same layout: `schemas/*.schema`, `VDA5050_EN.md`, `LICENSE-VDA5050`.
+
 Do not edit these files. To update: copy again from a newer commit and note it here.

@@ -1,0 +1,30 @@
+{
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "typeSpecification": {
+    "seriesName": "T6",
+    "agvKinematic": "THREEWHEEL",
+    "agvClass": "FORKLIFT",
+    "maxLoadMass": 0.0,
+    "localizationTypes": [],
+    "navigationTypes": []
+  },
+  "physicalParameters": {
+    "speedMin": 0.0,
+    "speedMax": 1.0,
+    "accelerationMax": 0.5,
+    "decelerationMax": 0.5,
+    "heightMax": 2.0,
+    "width": 1.0,
+    "length": 1.0
+  },
+  "protocolLimits": {
+    "maxStringLens": {},
+    "maxArrayLens": {},
+    "timing": { "minOrderInterval": 1.0, "minStateInterval": 1.0 }
+  },
+  "protocolFeatures": { "optionalParameters": [], "agvActions": [] },
+  "agvGeometry": {},
+  "loadSpecification": {}
+}

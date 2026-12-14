@@ -1,9 +1,9 @@
 [package]
 name = "vda5050"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "MIT"
-description = "Rust types for the VDA 5050 v3.0.1 AGV/AMR communication messages"
+description = "Rust types for the VDA 5050 v3.0.1 and v2.1.0 AGV/AMR communication messages"
 repository = "https://github.com/radevgit/vda5050"
 readme = "README.md"
 documentation = "https://docs.rs/vda5050"

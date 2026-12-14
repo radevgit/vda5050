@@ -1,0 +1,146 @@
+{
+  "headerId": 7,
+  "timestamp": "2026-12-14T10:00:06.00Z",
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "typeSpecification": {
+    "seriesName": "T6",
+    "seriesDescription": "tote carrier",
+    "agvKinematic": "DIFF",
+    "agvClass": "CARRIER",
+    "maxLoadMass": 300.0,
+    "localizationTypes": ["DMC"],
+    "navigationTypes": ["VIRTUAL_LINE_GUIDED"]
+  },
+  "physicalParameters": {
+    "speedMin": 0.1,
+    "speedMax": 1.8,
+    "angularSpeedMin": 0.1,
+    "angularSpeedMax": 2.0,
+    "accelerationMax": 0.5,
+    "decelerationMax": 0.5,
+    "heightMin": 1.0,
+    "heightMax": 4.0,
+    "width": 0.9,
+    "length": 1.8
+  },
+  "protocolLimits": {
+    "maxStringLens": {
+      "msgLen": 100000,
+      "topicSerialLen": 64,
+      "topicElemLen": 64,
+      "idLen": 64,
+      "idNumericalOnly": false,
+      "enumLen": 32,
+      "loadIdLen": 32
+    },
+    "maxArrayLens": {
+      "order.nodes": 100,
+      "order.edges": 99,
+      "node.actions": 8,
+      "edge.actions": 8,
+      "actions.actionsParameters": 8,
+      "instantActions": 8,
+      "trajectory.knotVector": 16,
+      "trajectory.controlPoints": 8,
+      "state.nodeStates": 100,
+      "state.edgeStates": 99,
+      "state.loads": 6,
+      "state.actionStates": 32,
+      "state.errors": 16,
+      "state.information": 16,
+      "error.errorReferences": 8,
+      "information.infoReferences": 8
+    },
+    "timing": {
+      "minOrderInterval": 1.0,
+      "minStateInterval": 1.0,
+      "defaultStateInterval": 30.0,
+      "visualizationInterval": 1.0
+    }
+  },
+  "protocolFeatures": {
+    "optionalParameters": [
+      {
+        "parameter": "order.nodes.nodePosition.allowedDeviationTheta",
+        "support": "SUPPORTED",
+        "description": "text"
+      }
+    ],
+    "agvActions": [
+      {
+        "actionType": "pick",
+        "actionDescription": "pick a tote",
+        "actionScopes": ["INSTANT", "NODE", "EDGE"],
+        "actionParameters": [
+          { "key": "height", "valueDataType": "FLOAT", "description": "m", "isOptional": true }
+        ],
+        "resultDescription": "text"
+      }
+    ]
+  },
+  "agvGeometry": {
+    "wheelDefinitions": [
+      {
+        "type": "DRIVE",
+        "isActiveDriven": true,
+        "isActiveSteered": false,
+        "position": { "x": 0.0, "y": 0.4, "theta": 0.0 },
+        "diameter": 0.2,
+        "width": 0.05,
+        "centerDisplacement": 0.0,
+        "constraints": "none"
+      }
+    ],
+    "envelopes2d": [
+      {
+        "set": "body",
+        "polygonPoints": [
+          { "x": 0.9, "y": 0.45 },
+          { "x": -0.9, "y": 0.45 },
+          { "x": -0.9, "y": -0.45 }
+        ],
+        "description": "unloaded"
+      }
+    ],
+    "envelopes3d": [
+      { "set": "body", "format": "DXF", "data": { "note": "any" }, "url": "https://example.com/body.dxf" }
+    ]
+  },
+  "loadSpecification": {
+    "loadPositions": ["front"],
+    "loadSets": [
+      {
+        "setName": "DEFAULT",
+        "loadType": "tote",
+        "loadPositions": ["front"],
+        "boundingBoxReference": { "x": 0.0, "y": 0.0, "z": 0.5 },
+        "loadDimensions": { "length": 0.6, "width": 0.4 },
+        "maxWeight": 30.0,
+        "minLoadhandlingHeight": 0.3,
+        "maxLoadhandlingHeight": 4.0,
+        "minLoadhandlingDepth": 0.1,
+        "maxLoadhandlingDepth": 0.6,
+        "minLoadhandlingTilt": 0.0,
+        "maxLoadhandlingTilt": 0.0,
+        "agvSpeedLimit": 1.5,
+        "agvAccelerationLimit": 0.5,
+        "agvDecelerationLimit": 0.5,
+        "pickTime": 8.0,
+        "dropTime": 8.0,
+        "description": "text"
+      }
+    ]
+  },
+  "vehicleConfig": {
+    "versions": [{ "key": "softwareVersion", "value": "1.0.0" }],
+    "network": {
+      "dnsServers": ["192.0.2.1"],
+      "localIpAddress": "192.0.2.10",
+      "ntpServers": ["192.0.2.1"],
+      "netmask": "255.255.255.0",
+      "defaultGateway": "192.0.2.1"
+    }
+  }
+}

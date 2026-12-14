@@ -1,0 +1,19 @@
+{
+  "headerId": 6,
+  "timestamp": "2026-12-14T10:00:05.00Z",
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "orderId": "",
+  "orderUpdateId": 0,
+  "lastNodeId": "",
+  "lastNodeSequenceId": 0,
+  "nodeStates": [],
+  "edgeStates": [],
+  "driving": false,
+  "actionStates": [],
+  "batteryState": { "batteryCharge": 100.0, "charging": false },
+  "operatingMode": "AUTOMATIC",
+  "errors": [],
+  "safetyState": { "eStop": "NONE", "fieldViolation": false }
+}

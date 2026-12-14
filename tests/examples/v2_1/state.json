@@ -1,0 +1,100 @@
+{
+  "headerId": 5,
+  "timestamp": "2026-12-14T10:00:04.00Z",
+  "version": "2.1.0",
+  "manufacturer": "ACME",
+  "serialNumber": "R-001",
+  "maps": [
+    { "mapId": "hall", "mapVersion": "1", "mapDescription": "ground floor", "mapStatus": "ENABLED" }
+  ],
+  "orderId": "o-1",
+  "orderUpdateId": 0,
+  "zoneSetId": "z-1",
+  "lastNodeId": "n1",
+  "lastNodeSequenceId": 0,
+  "nodeStates": [
+    {
+      "nodeId": "n2",
+      "sequenceId": 2,
+      "nodeDescription": "goal",
+      "released": true,
+      "nodePosition": { "x": 5.0, "y": 0.0, "theta": 0.0, "mapId": "hall" }
+    }
+  ],
+  "edgeStates": [
+    {
+      "edgeId": "e1",
+      "sequenceId": 1,
+      "edgeDescription": "aisle",
+      "released": true,
+      "trajectory": {
+        "degree": 1,
+        "knotVector": [0.0, 0.0, 1.0, 1.0],
+        "controlPoints": [
+          { "x": 0.0, "y": 0.0 },
+          { "x": 5.0, "y": 0.0 }
+        ]
+      }
+    }
+  ],
+  "agvPosition": {
+    "positionInitialized": true,
+    "localizationScore": 0.9,
+    "deviationRange": 0.05,
+    "x": 1.5,
+    "y": 0.0,
+    "theta": 0.0,
+    "mapId": "hall",
+    "mapDescription": "ground floor"
+  },
+  "velocity": { "vx": 1.0, "vy": 0.0, "omega": 0.0 },
+  "loads": [
+    {
+      "loadId": "L-1",
+      "loadType": "tote",
+      "loadPosition": "front",
+      "boundingBoxReference": { "x": 0.0, "y": 0.0, "z": 0.5, "theta": 0.0 },
+      "loadDimensions": { "length": 0.6, "width": 0.4, "height": 0.3 },
+      "weight": 12.5
+    }
+  ],
+  "driving": true,
+  "paused": false,
+  "newBaseRequest": false,
+  "distanceSinceLastNode": 1.5,
+  "actionStates": [
+    {
+      "actionId": "a-3",
+      "actionType": "pick",
+      "actionDescription": "pick a tote",
+      "actionStatus": "WAITING",
+      "resultDescription": "none yet"
+    }
+  ],
+  "batteryState": {
+    "batteryCharge": 80.0,
+    "batteryVoltage": 48.0,
+    "batteryHealth": 95,
+    "charging": false,
+    "reach": 12000
+  },
+  "operatingMode": "TEACHIN",
+  "errors": [
+    {
+      "errorType": "noRouteError",
+      "errorReferences": [{ "referenceKey": "nodeId", "referenceValue": "n2" }],
+      "errorDescription": "no route",
+      "errorHint": "send a new order",
+      "errorLevel": "WARNING"
+    }
+  ],
+  "information": [
+    {
+      "infoType": "debug",
+      "infoReferences": [{ "referenceKey": "orderId", "referenceValue": "o-1" }],
+      "infoDescription": "text",
+      "infoLevel": "DEBUG"
+    }
+  ],
+  "safetyState": { "eStop": "AUTOACK", "fieldViolation": false }
+}
