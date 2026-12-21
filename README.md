@@ -13,6 +13,14 @@ Not included: MQTT transport, topic handling, simulation or control logic.
 
 ## Example
 
+Add to your `Cargo.toml`:
+
+```toml
+[dependencies]
+vda5050 = "0.2"
+serde_json = "1"
+```
+
 ```rust
 use vda5050::order::Order;
 
